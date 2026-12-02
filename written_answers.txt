@@ -1,0 +1,38 @@
+ACTIVITY 9 – WRITTEN ANSWERS
+
+1. Why must DFS track visited vertices?
+A graph can contain cycles, so DFS must remember visited vertices to avoid visiting the same vertices again and getting stuck in infinite recursion.
+
+2. What is the difference between recursive DFS and iterative DFS?
+Recursive DFS uses function calls to go deeper into the graph. Iterative DFS uses a stack to manage which vertex to visit next.
+
+3. Why does iterative DFS push neighbors in reverse order?
+It makes the smallest neighbor get placed on top of the stack, so it is visited first when popped.
+
+4. How does BFS work?
+BFS visits vertices level by level. It uses a queue: the first vertex added is the first one removed.
+
+5. Why mark a vertex visited when it is added to the BFS queue?
+It prevents the same vertex from being added to the queue more than once.
+
+6. What does the distance array store?
+It stores the number of edges from the starting vertex to each reachable vertex. A value of -1 means the vertex was not reached.
+
+7. What does the parent array store?
+It stores the vertex from which each vertex was first discovered. The start vertex and unreachable vertices have parent -1.
+
+8. What is a connected component?
+It is a group of vertices where every vertex can be reached from every other vertex in that group.
+
+9. What is a bipartite graph?
+It is a graph whose vertices can be divided into two groups so that every edge connects vertices from different groups.
+
+10. Time and space complexity:
+- Building the graph: O(V + E) including the neighbor lists.
+- Recursive DFS: O(V + E) time and O(V) extra space, including the visited array and recursion stack.
+- Iterative DFS: O(V + E) time and O(V) extra space for the visited array and stack.
+- BFS: O(V + E) time and O(V) extra space for the visited array, distance array, parent array, and queue.
+- Counting connected components: O(V + E) time and O(V) extra space.
+- Checking if the graph is bipartite: O(V + E) time and O(V) extra space.
+
+Note: These answers explain the required concepts. The sample graph in the code may need to be replaced with the graph from your class handout.
