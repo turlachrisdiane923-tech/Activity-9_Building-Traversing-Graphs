@@ -1,0 +1,14 @@
+ACTIVITY 9 – FINAL SUBMISSION CHECKLIST
+
+Before submitting to your professor:
+
+[ ] Check the sample graph edges with your instructor's Part 1 graph.
+[ ] If the instructor provided a different graph, update the edges list in graph_traversal.py.
+[ ] Run graph_traversal.py and make sure it works.
+[ ] Include your own handwritten work photo/scan if your professor requires it.
+[ ] Check that your name and section are correct in the repository details.
+[ ] Upload all project files to a PUBLIC GitHub repository.
+[ ] Attach the GitHub repository URL to Google Classroom and click Turn in.
+
+IMPORTANT:
+The PDF provided for this task does not show the Part 1 target graph. The program currently uses a sample graph. Do not submit the sample edges as the required class graph unless they match your instructor's graph.
